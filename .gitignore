@@ -1,0 +1,14 @@
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+app/build/
+dist/
+*.apk
+*.idsig
+*.class
+*.dex
+*.o
+obj/
+__pycache__/
