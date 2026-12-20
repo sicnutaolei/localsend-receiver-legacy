@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalSend Receiver</string>
+    <string name="status_running">Service running</string>
+    <string name="status_stopped">Service stopped</string>
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="confirm_before_receive">Confirm before receive</string>
+    <string name="endpoint_format">Endpoint: https://%1$s:%2$d</string>
+    <string name="dialog_title">Receive files?</string>
+    <string name="dialog_message_format">From: %1$s</string>
+    <string name="dialog_total_format">Total: %1$s</string>
+    <string name="dialog_accept">Accept</string>
+    <string name="dialog_reject">Reject</string>
+</resources>
